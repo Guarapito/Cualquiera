@@ -1,0 +1,28 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 200px 200px 200px;
+  grid-template-areas:
+    "hulk capitan capitan"
+    "ironman ironman logo"
+    "thor blackwidow hawkeye";
+  gap: 5px;
+}
+
+.item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  color: white;
+  font-weight: bold;
+}
+
+/* Asignación de áreas */
+.item-1 { grid-area: hulk; background: green; }
+.item-2 { grid-area: capitan; background: blue; }
+.item-3 { grid-area: logo; background: purple; }
+.item-4 { grid-area: ironman; background: red; }
+.item-5 { grid-area: thor; background: skyblue; }
+.item-6 { grid-area: blackwidow; background: pink; }
+.item-7 { grid-area: hawkeye; background: brown; }
